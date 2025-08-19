@@ -1,1 +1,1 @@
-# Classroom-Attendance-Management-System
+# Classroom-QR-based-Attendance-System
